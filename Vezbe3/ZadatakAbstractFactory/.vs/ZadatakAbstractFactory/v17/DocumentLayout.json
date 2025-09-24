@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\zadatakabstractfactory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\zadatakabstractfactory\\v3patterni.abstractfactory\\ishoefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\v3patterni.abstractfactory\\ishoefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\zadatakabstractfactory\\v3patterni.abstractfactory\\usasneakers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\v3patterni.abstractfactory\\usasneakers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\zadatakabstractfactory\\v3patterni.abstractfactory\\usafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\v3patterni.abstractfactory\\usafactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\zadatakabstractfactory\\v3patterni.abstractfactory\\usaboots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\v3patterni.abstractfactory\\usaboots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\zadatakabstractfactory\\v3patterni.abstractfactory\\isneakers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\v3patterni.abstractfactory\\isneakers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe3\\zadatakabstractfactory\\zadatakabstractfactory\\v3patterni.abstractfactory\\eufactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\v3patterni.abstractfactory\\eufactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\zadatakabstractfactory\\v3patterni.abstractfactory\\euboots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\v3patterni.abstractfactory\\euboots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\zadatakabstractfactory\\v3patterni.abstractfactory\\iboots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\v3patterni.abstractfactory\\iboots.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\zadatakabstractfactory\\v3patterni.abstractfactory\\eusneakers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7F29E36-765C-45A1-834E-D601FC13EB53}|ZadatakAbstractFactory\\ZadatakAbstractFactory.csproj|solutionrelative:zadatakabstractfactory\\v3patterni.abstractfactory\\eusneakers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "USASneakers.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USASneakers.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USASneakers.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USASneakers.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USASneakers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:47:50.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "USAFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USAFactory.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USAFactory.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USAFactory.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USAFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:47:45.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "USABoots.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USABoots.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USABoots.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USABoots.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\USABoots.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:42:33.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ISneakers.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\ISneakers.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\ISneakers.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\ISneakers.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\ISneakers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:42:24.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IShoeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\IShoeFactory.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\IShoeFactory.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\IShoeFactory.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\IShoeFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:42:14.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IBoots.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\IBoots.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\IBoots.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\IBoots.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\IBoots.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:42:11.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EUSneakers.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUSneakers.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUSneakers.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUSneakers.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUSneakers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:42:07.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EUBoots.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUBoots.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUBoots.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUBoots.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUBoots.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:41:59.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EUFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUFactory.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUFactory.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUFactory.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\V3Patterni.AbstractFactory\\EUFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:41:46.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\Program.cs",
+              "RelativeDocumentMoniker": "ZadatakAbstractFactory\\Program.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe3\\ZadatakAbstractFactory\\ZadatakAbstractFactory\\Program.cs",
+              "RelativeToolTip": "ZadatakAbstractFactory\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:21:40.882Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+D:\!FTN\!RVAVezbe\DesignPattern zadaci\Vezbe 2\ZadatakCommand\ZadatakCommand\obj\Debug\ZadatakCommand.csproj.AssemblyReference.cache
+D:\!FTN\!RVAVezbe\DesignPattern zadaci\Vezbe 2\ZadatakCommand\ZadatakCommand\obj\Debug\ZadatakCommand.csproj.CoreCompileInputs.cache
+D:\!FTN\!RVAVezbe\DesignPattern zadaci\Vezbe 2\ZadatakCommand\ZadatakCommand\bin\Debug\ZadatakCommand.exe.config
+D:\!FTN\!RVAVezbe\DesignPattern zadaci\Vezbe 2\ZadatakCommand\ZadatakCommand\bin\Debug\ZadatakCommand.exe
+D:\!FTN\!RVAVezbe\DesignPattern zadaci\Vezbe 2\ZadatakCommand\ZadatakCommand\bin\Debug\ZadatakCommand.pdb
+D:\!FTN\!RVAVezbe\DesignPattern zadaci\Vezbe 2\ZadatakCommand\ZadatakCommand\obj\Debug\ZadatakCommand.exe
+D:\!FTN\!RVAVezbe\DesignPattern zadaci\Vezbe 2\ZadatakCommand\ZadatakCommand\obj\Debug\ZadatakCommand.pdb
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe2\ZadatakCommand\ZadatakCommand\bin\Debug\ZadatakCommand.exe.config
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe2\ZadatakCommand\ZadatakCommand\bin\Debug\ZadatakCommand.exe
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe2\ZadatakCommand\ZadatakCommand\bin\Debug\ZadatakCommand.pdb
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe2\ZadatakCommand\ZadatakCommand\obj\Debug\ZadatakCommand.csproj.AssemblyReference.cache
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe2\ZadatakCommand\ZadatakCommand\obj\Debug\ZadatakCommand.exe.config
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe2\ZadatakCommand\ZadatakCommand\obj\Debug\ZadatakCommand.csproj.CoreCompileInputs.cache
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe2\ZadatakCommand\ZadatakCommand\obj\Debug\ZadatakCommand.exe
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe2\ZadatakCommand\ZadatakCommand\obj\Debug\ZadatakCommand.pdb

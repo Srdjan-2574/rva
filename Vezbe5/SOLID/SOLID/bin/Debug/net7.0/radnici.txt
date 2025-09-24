@@ -1,0 +1,8 @@
+Ime: Mika
+Prezime: Mikic
+Jmbg: 0305010000000
+*****************
+Ime: Luka
+Prezime: Lukic
+Jmbg: 1002020000000
+*****************

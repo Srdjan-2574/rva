@@ -1,0 +1,179 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe4\\zadatakstrategy\\zadatakstrategy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|solutionrelative:zadatakstrategy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe4\\zadatakstrategy\\zadatakstrategy\\v4patterni.strategy\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|solutionrelative:zadatakstrategy\\v4patterni.strategy\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\zadatakstrategy\\v4patterni.strategy\\isalarystrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|solutionrelative:zadatakstrategy\\v4patterni.strategy\\isalarystrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\zadatakstrategy\\v4patterni.strategy\\firefighter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|solutionrelative:zadatakstrategy\\v4patterni.strategy\\firefighter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\zadatakstrategy\\v4patterni.strategy\\fixedsalarystrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|solutionrelative:zadatakstrategy\\v4patterni.strategy\\fixedsalarystrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\zadatakstrategy\\v4patterni.strategy\\hourlysalarystrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|solutionrelative:zadatakstrategy\\v4patterni.strategy\\hourlysalarystrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\zadatakstrategy\\v4patterni.strategy\\ijobrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|solutionrelative:zadatakstrategy\\v4patterni.strategy\\ijobrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\zadatakstrategy\\v4patterni.strategy\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|solutionrelative:zadatakstrategy\\v4patterni.strategy\\professor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\zadatakstrategy\\v4patterni.strategy\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC0E613-4F83-4116-911E-C202B2B29B93}|ZadatakStrategy\\ZadatakStrategy.csproj|solutionrelative:zadatakstrategy\\v4patterni.strategy\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\Employee.cs",
+              "RelativeDocumentMoniker": "ZadatakStrategy\\V4Patterni.Strategy\\Employee.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\Employee.cs",
+              "RelativeToolTip": "ZadatakStrategy\\V4Patterni.Strategy\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T10:15:59.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HourlySalaryStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\HourlySalaryStrategy.cs",
+              "RelativeDocumentMoniker": "ZadatakStrategy\\V4Patterni.Strategy\\HourlySalaryStrategy.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\HourlySalaryStrategy.cs",
+              "RelativeToolTip": "ZadatakStrategy\\V4Patterni.Strategy\\HourlySalaryStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:39:22.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IJobRole.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\IJobRole.cs",
+              "RelativeDocumentMoniker": "ZadatakStrategy\\V4Patterni.Strategy\\IJobRole.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\IJobRole.cs",
+              "RelativeToolTip": "ZadatakStrategy\\V4Patterni.Strategy\\IJobRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:39:18.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ISalaryStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\ISalaryStrategy.cs",
+              "RelativeDocumentMoniker": "ZadatakStrategy\\V4Patterni.Strategy\\ISalaryStrategy.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\ISalaryStrategy.cs",
+              "RelativeToolTip": "ZadatakStrategy\\V4Patterni.Strategy\\ISalaryStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:39:15.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Professor.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\Professor.cs",
+              "RelativeDocumentMoniker": "ZadatakStrategy\\V4Patterni.Strategy\\Professor.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\Professor.cs",
+              "RelativeToolTip": "ZadatakStrategy\\V4Patterni.Strategy\\Professor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:39:13.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\Doctor.cs",
+              "RelativeDocumentMoniker": "ZadatakStrategy\\V4Patterni.Strategy\\Doctor.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\Doctor.cs",
+              "RelativeToolTip": "ZadatakStrategy\\V4Patterni.Strategy\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:39:11.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Firefighter.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\Firefighter.cs",
+              "RelativeDocumentMoniker": "ZadatakStrategy\\V4Patterni.Strategy\\Firefighter.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\Firefighter.cs",
+              "RelativeToolTip": "ZadatakStrategy\\V4Patterni.Strategy\\Firefighter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:39:04.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FixedSalaryStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\FixedSalaryStrategy.cs",
+              "RelativeDocumentMoniker": "ZadatakStrategy\\V4Patterni.Strategy\\FixedSalaryStrategy.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\V4Patterni.Strategy\\FixedSalaryStrategy.cs",
+              "RelativeToolTip": "ZadatakStrategy\\V4Patterni.Strategy\\FixedSalaryStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:39:00.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\Program.cs",
+              "RelativeDocumentMoniker": "ZadatakStrategy\\Program.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe4\\ZadatakStrategy\\ZadatakStrategy\\Program.cs",
+              "RelativeToolTip": "ZadatakStrategy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T13:34:26.887Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

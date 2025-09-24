@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe2\\zadatakcommand\\zadatakcommand\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|solutionrelative:zadatakcommand\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\zadatakcommand\\patterni.command\\addcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|solutionrelative:zadatakcommand\\patterni.command\\addcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\zadatakcommand\\patterni.command\\multiplycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|solutionrelative:zadatakcommand\\patterni.command\\multiplycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\zadatakcommand\\patterni.command\\subtractcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|solutionrelative:zadatakcommand\\patterni.command\\subtractcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\zadatakcommand\\patterni.command\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|solutionrelative:zadatakcommand\\patterni.command\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\zadatakcommand\\patterni.command\\dividecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|solutionrelative:zadatakcommand\\patterni.command\\dividecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\zadatakcommand\\patterni.command\\commandmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|solutionrelative:zadatakcommand\\patterni.command\\commandmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\zadatakcommand\\patterni.command\\calculatorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|solutionrelative:zadatakcommand\\patterni.command\\calculatorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\zadatakcommand\\patterni.command\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8AC9704-56CE-4584-B76F-7ABE9E75999A}|ZadatakCommand\\ZadatakCommand.csproj|solutionrelative:zadatakcommand\\patterni.command\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CommandManager.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\CommandManager.cs",
+              "RelativeDocumentMoniker": "ZadatakCommand\\Patterni.Command\\CommandManager.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\CommandManager.cs",
+              "RelativeToolTip": "ZadatakCommand\\Patterni.Command\\CommandManager.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA1wCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T09:50:57.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MultiplyCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\MultiplyCommand.cs",
+              "RelativeDocumentMoniker": "ZadatakCommand\\Patterni.Command\\MultiplyCommand.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\MultiplyCommand.cs",
+              "RelativeToolTip": "ZadatakCommand\\Patterni.Command\\MultiplyCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:40:45.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SubtractCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\SubtractCommand.cs",
+              "RelativeDocumentMoniker": "ZadatakCommand\\Patterni.Command\\SubtractCommand.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\SubtractCommand.cs",
+              "RelativeToolTip": "ZadatakCommand\\Patterni.Command\\SubtractCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:40:37.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DivideCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\DivideCommand.cs",
+              "RelativeDocumentMoniker": "ZadatakCommand\\Patterni.Command\\DivideCommand.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\DivideCommand.cs",
+              "RelativeToolTip": "ZadatakCommand\\Patterni.Command\\DivideCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:40:26.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICommand.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\ICommand.cs",
+              "RelativeDocumentMoniker": "ZadatakCommand\\Patterni.Command\\ICommand.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\ICommand.cs",
+              "RelativeToolTip": "ZadatakCommand\\Patterni.Command\\ICommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:40:24.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CalculatorCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\CalculatorCommand.cs",
+              "RelativeDocumentMoniker": "ZadatakCommand\\Patterni.Command\\CalculatorCommand.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\CalculatorCommand.cs",
+              "RelativeToolTip": "ZadatakCommand\\Patterni.Command\\CalculatorCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:40:14.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\AddCommand.cs",
+              "RelativeDocumentMoniker": "ZadatakCommand\\Patterni.Command\\AddCommand.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\AddCommand.cs",
+              "RelativeToolTip": "ZadatakCommand\\Patterni.Command\\AddCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:40:05.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\Calculator.cs",
+              "RelativeDocumentMoniker": "ZadatakCommand\\Patterni.Command\\Calculator.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Patterni.Command\\Calculator.cs",
+              "RelativeToolTip": "ZadatakCommand\\Patterni.Command\\Calculator.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T13:39:57.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Program.cs",
+              "RelativeDocumentMoniker": "ZadatakCommand\\Program.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakCommand\\ZadatakCommand\\Program.cs",
+              "RelativeToolTip": "ZadatakCommand\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:25:41.949Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

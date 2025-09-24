@@ -1,0 +1,174 @@
+<Project>
+  <Name>solid</Name>
+  <ProjectItem type="NClass.DiagramEditor.ClassDiagram.Diagram" assembly="NClass.DiagramEditor, Version=2.4.1823.0, Culture=neutral, PublicKeyToken=null">
+    <Name>principi</Name>
+    <Language>CSharp</Language>
+    <Entities>
+      <Entity type="Class">
+        <Name>Radnik</Name>
+        <Access>Public</Access>
+        <Location left="305" top="175" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">string ime</Member>
+        <Member type="Field">string prezime</Member>
+        <Member type="Field">string jmbg</Member>
+        <Member type="Field">int radniStaz</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>GeneratorTxt</Name>
+        <Access>Public</Access>
+        <Location left="1055" top="144" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">string putanja</Member>
+        <Member type="Method">public void Upisi(IOsnovneInfo r)</Member>
+        <Member type="Method">public void Ispisi()</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>GeneratorXml</Name>
+        <Access>Public</Access>
+        <Location left="1064" top="409" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">string putanja</Member>
+        <Member type="Method">public void Upisi(IOsnovneInfo r)</Member>
+        <Member type="Method">public void Ispisi()</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Interface">
+        <Name>IGenerator</Name>
+        <Access>Public</Access>
+        <Location left="801" top="175" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Method">void Upisi(IOsnovneInfo r)</Member>
+        <Member type="Method">void Ispisi()</Member>
+      </Entity>
+      <Entity type="Class">
+        <Name>RadnikMenadzer</Name>
+        <Access>Public</Access>
+        <Location left="576" top="175" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">public List&lt;IOsnovneInfo&gt; radnici</Member>
+        <Member type="Field">public IGenerator generator</Member>
+        <Member type="Method">public void Ispisi()</Member>
+        <Member type="Method">public void UpisiSve()</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>Stipendista</Name>
+        <Access>Public</Access>
+        <Location left="62" top="472" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">string ime</Member>
+        <Member type="Field">string prezime</Member>
+        <Member type="Field">string jmbg</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>Zaposleni</Name>
+        <Access>Public</Access>
+        <Location left="305" top="457" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Interface">
+        <Name>IOsnovneInfo</Name>
+        <Access>Public</Access>
+        <Location left="60" top="175" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Property">string Ime { get; set; }</Member>
+        <Member type="Property">string Prezime { get; set; }</Member>
+        <Member type="Property">string Jmbg { get; set; }</Member>
+      </Entity>
+      <Entity type="Interface">
+        <Name>IVrata</Name>
+        <Access>Public</Access>
+        <Location left="530" top="566" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Method">void Otvori()</Member>
+        <Member type="Method">void Zatvori()</Member>
+      </Entity>
+      <Entity type="Interface">
+        <Name>IKljuc</Name>
+        <Access>Public</Access>
+        <Location left="799" top="566" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Method">void Otkljucaj()</Member>
+        <Member type="Method">void Zakljucaj()</Member>
+      </Entity>
+    </Entities>
+    <Relationships>
+      <Relationship type="Realization" first="1" second="3">
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+        <BendPoint relativeToStartShape="False">
+          <X>988</X>
+          <Y>283</Y>
+        </BendPoint>
+      </Relationship>
+      <Relationship type="Realization" first="2" second="3">
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+      </Relationship>
+      <Relationship type="Association" first="4" second="0">
+        <Label>sadrzi</Label>
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+        <Direction>Unidirectional</Direction>
+        <AssociationType>Association</AssociationType>
+        <StartMultiplicity>0..1</StartMultiplicity>
+        <EndMultiplicity>0..*</EndMultiplicity>
+      </Relationship>
+      <Relationship type="Association" first="4" second="3">
+        <Label>generise</Label>
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+        <Direction>Unidirectional</Direction>
+        <AssociationType>Association</AssociationType>
+        <EndMultiplicity>1</EndMultiplicity>
+      </Relationship>
+      <Relationship type="Realization" first="0" second="7">
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+      </Relationship>
+      <Relationship type="Realization" first="5" second="7">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Generalization" first="6" second="0">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Generalization" first="9" second="8">
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+      </Relationship>
+      <Relationship type="Realization" first="5" second="8">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>156</X>
+          <Y>768</Y>
+        </BendPoint>
+      </Relationship>
+      <Relationship type="Realization" first="0" second="9">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>555</X>
+          <Y>438</Y>
+        </BendPoint>
+      </Relationship>
+    </Relationships>
+  </ProjectItem>
+</Project>

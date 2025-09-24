@@ -1,0 +1,157 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe2\\zadatakadapter\\adapter\\patterni.adapter\\cistacica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|solutionrelative:adapter\\patterni.adapter\\cistacica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\adapter\\patterni.adapter\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|solutionrelative:adapter\\patterni.adapter\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\adapter\\patterni.adapter\\portir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|solutionrelative:adapter\\patterni.adapter\\portir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\adapter\\patterni.adapter\\profesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|solutionrelative:adapter\\patterni.adapter\\profesor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\adapter\\patterni.adapter\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|solutionrelative:adapter\\patterni.adapter\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\adapter\\patterni.adapter\\studentadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|solutionrelative:adapter\\patterni.adapter\\studentadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\adapter\\patterni.adapter\\zaposleni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|solutionrelative:adapter\\patterni.adapter\\zaposleni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\adapter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0C67F5-0652-477E-AE2D-6CE5DA68C0A7}|Adapter\\Adapter.csproj|solutionrelative:adapter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentAdapter.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\StudentAdapter.cs",
+              "RelativeDocumentMoniker": "Adapter\\Patterni.Adapter\\StudentAdapter.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\StudentAdapter.cs",
+              "RelativeToolTip": "Adapter\\Patterni.Adapter\\StudentAdapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:14:33.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Student.cs",
+              "RelativeDocumentMoniker": "Adapter\\Patterni.Adapter\\Student.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Student.cs",
+              "RelativeToolTip": "Adapter\\Patterni.Adapter\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:13:26.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Person.cs",
+              "RelativeDocumentMoniker": "Adapter\\Patterni.Adapter\\Person.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Person.cs",
+              "RelativeToolTip": "Adapter\\Patterni.Adapter\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:13:12.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Profesor.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Profesor.cs",
+              "RelativeDocumentMoniker": "Adapter\\Patterni.Adapter\\Profesor.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Profesor.cs",
+              "RelativeToolTip": "Adapter\\Patterni.Adapter\\Profesor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:13:07.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Portir.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Portir.cs",
+              "RelativeDocumentMoniker": "Adapter\\Patterni.Adapter\\Portir.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Portir.cs",
+              "RelativeToolTip": "Adapter\\Patterni.Adapter\\Portir.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:13:04.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Zaposleni.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Zaposleni.cs",
+              "RelativeDocumentMoniker": "Adapter\\Patterni.Adapter\\Zaposleni.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Zaposleni.cs",
+              "RelativeToolTip": "Adapter\\Patterni.Adapter\\Zaposleni.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:12:39.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cistacica.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Cistacica.cs",
+              "RelativeDocumentMoniker": "Adapter\\Patterni.Adapter\\Cistacica.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Patterni.Adapter\\Cistacica.cs",
+              "RelativeToolTip": "Adapter\\Patterni.Adapter\\Cistacica.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T16:11:10.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Program.cs",
+              "RelativeDocumentMoniker": "Adapter\\Program.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe2\\ZadatakAdapter\\Adapter\\Program.cs",
+              "RelativeToolTip": "Adapter\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T15:54:50.814Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

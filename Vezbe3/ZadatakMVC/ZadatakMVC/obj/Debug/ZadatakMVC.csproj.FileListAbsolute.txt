@@ -1,0 +1,15 @@
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 4\ZadatakMVC\ZadatakMVC\bin\Debug\ZadatakMVC.exe.config
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 4\ZadatakMVC\ZadatakMVC\bin\Debug\ZadatakMVC.exe
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 4\ZadatakMVC\ZadatakMVC\bin\Debug\ZadatakMVC.pdb
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 4\ZadatakMVC\ZadatakMVC\obj\Debug\ZadatakMVC.csproj.AssemblyReference.cache
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 4\ZadatakMVC\ZadatakMVC\obj\Debug\ZadatakMVC.csproj.CoreCompileInputs.cache
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 4\ZadatakMVC\ZadatakMVC\obj\Debug\ZadatakMVC.exe
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 4\ZadatakMVC\ZadatakMVC\obj\Debug\ZadatakMVC.pdb
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakMVC\ZadatakMVC\bin\Debug\ZadatakMVC.exe.config
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakMVC\ZadatakMVC\bin\Debug\ZadatakMVC.exe
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakMVC\ZadatakMVC\bin\Debug\ZadatakMVC.pdb
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakMVC\ZadatakMVC\obj\Debug\ZadatakMVC.csproj.AssemblyReference.cache
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakMVC\ZadatakMVC\obj\Debug\ZadatakMVC.exe.config
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakMVC\ZadatakMVC\obj\Debug\ZadatakMVC.csproj.CoreCompileInputs.cache
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakMVC\ZadatakMVC\obj\Debug\ZadatakMVC.exe
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakMVC\ZadatakMVC\obj\Debug\ZadatakMVC.pdb

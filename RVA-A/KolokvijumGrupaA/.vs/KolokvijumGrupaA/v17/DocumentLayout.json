@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\top.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\igrac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\igrac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\sahista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\sahista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\potezkomanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\potezkomanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\piun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\piun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\lovac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\lovac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\konj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\konj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\ipotezkomanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\ipotezkomanda.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\figura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|c:\\users\\srky\\desktop\\new folder\\sanja_simic_pr722021_grupaa\\kolokvijumgrupaa\\kolokvijum.zad\\ilogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6853CF99-DD2A-4E92-9DD9-BF2D37A41EFE}|KolokvijumGrupaA.csproj|solutionrelative:kolokvijum.zad\\ilogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:24:48.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Top.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Top.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\Top.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Top.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\Top.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:24:46.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sahista.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Sahista.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\Sahista.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Sahista.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\Sahista.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:24:38.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PotezKomanda.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\PotezKomanda.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\PotezKomanda.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\PotezKomanda.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\PotezKomanda.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:24:09.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Piun.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Piun.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\Piun.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Piun.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\Piun.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:24:03.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Lovac.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Lovac.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\Lovac.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Lovac.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\Lovac.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:24:00.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Konj.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Konj.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\Konj.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Konj.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\Konj.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:23:49.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPotezKomanda.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\IPotezKomanda.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\IPotezKomanda.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\IPotezKomanda.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\IPotezKomanda.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:23:47.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Igrac.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Igrac.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\Igrac.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Igrac.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\Igrac.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:23:41.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Figura.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Figura.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\Figura.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\Figura.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\Figura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:23:36.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ILogger.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\ILogger.cs",
+              "RelativeDocumentMoniker": "Kolokvijum.Zad\\ILogger.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\New folder\\sanja_simic_pr722021_grupaA\\KolokvijumGrupaA\\Kolokvijum.Zad\\ILogger.cs",
+              "RelativeToolTip": "Kolokvijum.Zad\\ILogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:23:31.998Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+<Project>
+  <Name>V3Patterni</Name>
+  <ProjectItem type="NClass.DiagramEditor.ClassDiagram.Diagram" assembly="NClass.DiagramEditor, Version=2.4.1823.0, Culture=neutral, PublicKeyToken=null">
+    <Name>Flyweight</Name>
+    <Language>CSharp</Language>
+    <Entities>
+      <Entity type="Class">
+        <Name>Character</Name>
+        <Access>Public</Access>
+        <Location left="801" top="411" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">private char symbol</Member>
+        <Member type="Field">private int height</Member>
+        <Member type="Field">private int width</Member>
+        <Member type="Field">private int ascent</Member>
+        <Member type="Field">private int descent</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>CharacterFactory</Name>
+        <Access>Public</Access>
+        <Location left="392" top="68" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Method">public ICharacter GetCharacter(char symbol)</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Interface">
+        <Name>ICharacter</Name>
+        <Access>Public</Access>
+        <Location left="800" top="68" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Method">void Display(int pointSize)</Member>
+      </Entity>
+    </Entities>
+    <Relationships>
+      <Relationship type="Realization" first="0" second="2">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Association" first="1" second="2">
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+        <Direction>Unidirectional</Direction>
+        <AssociationType>Aggregation</AssociationType>
+      </Relationship>
+    </Relationships>
+  </ProjectItem>
+  <ProjectItem type="NClass.DiagramEditor.ClassDiagram.Diagram" assembly="NClass.DiagramEditor, Version=2.4.1823.0, Culture=neutral, PublicKeyToken=null">
+    <Name>Observer</Name>
+    <Language>CSharp</Language>
+    <Entities>
+      <Entity type="Interface">
+        <Name>IObserver</Name>
+        <Access>Public</Access>
+        <Location left="834" top="60" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Method">void Update(WeatherData data)</Member>
+      </Entity>
+      <Entity type="Class">
+        <Name>TextDisplay</Name>
+        <Access>Public</Access>
+        <Location left="993" top="325" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>AsciiDisplay</Name>
+        <Access>Public</Access>
+        <Location left="1144" top="60" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>WeatherStation</Name>
+        <Access>Public</Access>
+        <Location left="537" top="60" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">private WeatherData currentData</Member>
+        <Member type="Field">private List&lt;IObserver&gt; observers</Member>
+        <Member type="Method">public void MeasureWeather()</Member>
+        <Member type="Method">public void RegisterObserver(IObserver observer)</Member>
+        <Member type="Method">public void UnregisterObserver(IObserver observer)</Member>
+        <Member type="Method">public void NotifyObservers()</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>WeatherData</Name>
+        <Access>Public</Access>
+        <Location left="305" top="60" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">public WeatherCondition Condition</Member>
+        <Member type="Property">public int CurrentTemp { get; set; }</Member>
+        <Member type="Property">public int MinTemp { get; set; }</Member>
+        <Member type="Property">public int MaxTemp { get; set; }</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Enum">
+        <Name>WeatherCondition</Name>
+        <Access>Public</Access>
+        <Location left="100" top="60" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Value>SUNNY</Value>
+        <Value>RAINY</Value>
+        <Value>OVERCAST</Value>
+        <Value>FOGGY</Value>
+        <Value>SNOWY</Value>
+        <Value>STORMY</Value>
+      </Entity>
+    </Entities>
+    <Relationships>
+      <Relationship type="Realization" first="2" second="0">
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+      </Relationship>
+      <Relationship type="Realization" first="1" second="0">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>1074</X>
+          <Y>232</Y>
+        </BendPoint>
+        <BendPoint relativeToStartShape="False">
+          <X>1021</X>
+          <Y>220</Y>
+        </BendPoint>
+      </Relationship>
+      <Relationship type="Association" first="2" second="3">
+        <Label>
+        </Label>
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>1229</X>
+          <Y>21</Y>
+        </BendPoint>
+        <BendPoint relativeToStartShape="False">
+          <X>613</X>
+          <Y>21</Y>
+        </BendPoint>
+        <Direction>Unidirectional</Direction>
+        <AssociationType>Association</AssociationType>
+        <StartMultiplicity>0..*</StartMultiplicity>
+        <EndMultiplicity>1</EndMultiplicity>
+      </Relationship>
+      <Relationship type="Association" first="1" second="3">
+        <Label>
+        </Label>
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+        <BendPoint relativeToStartShape="False">
+          <X>637</X>
+          <Y>429</Y>
+        </BendPoint>
+        <Direction>Unidirectional</Direction>
+        <AssociationType>Association</AssociationType>
+        <StartMultiplicity>0..*</StartMultiplicity>
+        <EndMultiplicity>1</EndMultiplicity>
+      </Relationship>
+      <Relationship type="Association" first="3" second="4">
+        <Label>
+        </Label>
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>587</X>
+          <Y>344</Y>
+        </BendPoint>
+        <BendPoint relativeToStartShape="False">
+          <X>384</X>
+          <Y>367</Y>
+        </BendPoint>
+        <Direction>Unidirectional</Direction>
+        <AssociationType>Association</AssociationType>
+      </Relationship>
+      <Relationship type="Association" first="3" second="0">
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+        <Direction>Unidirectional</Direction>
+        <AssociationType>Composition</AssociationType>
+        <StartMultiplicity>1</StartMultiplicity>
+        <EndMultiplicity>0..*</EndMultiplicity>
+      </Relationship>
+    </Relationships>
+  </ProjectItem>
+  <ProjectItem type="NClass.DiagramEditor.ClassDiagram.Diagram" assembly="NClass.DiagramEditor, Version=2.4.1823.0, Culture=neutral, PublicKeyToken=null">
+    <Name>State</Name>
+    <Language>CSharp</Language>
+    <Entities>
+      <Entity type="Class">
+        <Name>AccountState</Name>
+        <Access>Public</Access>
+        <Location left="752" top="69" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">protected Account account</Member>
+        <Member type="Method">public abstract void Deposit(double amount)</Member>
+        <Member type="Method">public abstract void Withdraw(double amount)</Member>
+        <Member type="Method">protected abstract void StateChangeCheck()</Member>
+        <Modifier>Abstract</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>StandardState</Name>
+        <Access>Public</Access>
+        <Location left="509" top="401" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>MinusState</Name>
+        <Access>Public</Access>
+        <Location left="752" top="401" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>BonusState</Name>
+        <Access>Public</Access>
+        <Location left="989" top="401" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>Account</Name>
+        <Access>Public</Access>
+        <Location left="407" top="69" />
+        <Size width="162" height="247" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">AccountState state</Member>
+        <Member type="Field">public double lowLimit</Member>
+        <Member type="Field">public double highLimit</Member>
+        <Member type="Field">public double balance</Member>
+        <Member type="Constructor">public Account()</Member>
+        <Member type="Method">public void SetState(AccountState newState)</Member>
+        <Member type="Method">private void SetStateForBalance()</Member>
+        <Member type="Method">public void Deposit(double amount)</Member>
+        <Member type="Method">public void Withdraw(double amount)</Member>
+        <Member type="Method">public void PrintState()</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+    </Entities>
+    <Relationships>
+      <Relationship type="Generalization" first="2" second="0">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Generalization" first="1" second="0">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Generalization" first="3" second="0">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Association" first="4" second="0">
+        <Label>State</Label>
+        <StartOrientation>Horizontal</StartOrientation>
+        <EndOrientation>Horizontal</EndOrientation>
+        <Direction>Unidirectional</Direction>
+        <AssociationType>Composition</AssociationType>
+        <StartMultiplicity>1</StartMultiplicity>
+        <EndMultiplicity>0..1</EndMultiplicity>
+      </Relationship>
+    </Relationships>
+  </ProjectItem>
+  <ProjectItem type="NClass.DiagramEditor.ClassDiagram.Diagram" assembly="NClass.DiagramEditor, Version=2.4.1823.0, Culture=neutral, PublicKeyToken=null">
+    <Name>AbstractFactory</Name>
+    <Language>CSharp</Language>
+    <Entities>
+      <Entity type="Interface">
+        <Name>IBoots</Name>
+        <Access>Public</Access>
+        <Location left="619" top="54" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Method">void DisplayInfo()</Member>
+      </Entity>
+      <Entity type="Interface">
+        <Name>ISneakers</Name>
+        <Access>Public</Access>
+        <Location left="1038" top="54" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Method">void DisplayInfo()</Member>
+      </Entity>
+      <Entity type="Class">
+        <Name>EUBoots</Name>
+        <Access>Public</Access>
+        <Location left="513" top="355" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">private int size</Member>
+        <Member type="Constructor">public EUBoots()</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>USABoots</Name>
+        <Access>Public</Access>
+        <Location left="724" top="355" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">private int size</Member>
+        <Member type="Constructor">public USABoots()</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>USASneakers</Name>
+        <Access>Public</Access>
+        <Location left="1142" top="355" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">private int size</Member>
+        <Member type="Constructor">public USASneakers()</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>EUSneakers</Name>
+        <Access>Public</Access>
+        <Location left="931" top="355" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Field">private int size</Member>
+        <Member type="Constructor">public EUSneakers()</Member>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Interface">
+        <Name>IShoeFactory</Name>
+        <Access>Public</Access>
+        <Location left="161" top="54" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Member type="Method">IBoots ManufactureBoots(string sizeType)</Member>
+        <Member type="Method">ISneakers ManufactureSneakers(string sizeType)</Member>
+      </Entity>
+      <Entity type="Class">
+        <Name>EUFactory</Name>
+        <Access>Public</Access>
+        <Location left="39" top="355" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Modifier>None</Modifier>
+      </Entity>
+      <Entity type="Class">
+        <Name>USAFactory</Name>
+        <Access>Public</Access>
+        <Location left="290" top="355" />
+        <Size width="162" height="216" />
+        <Collapsed>False</Collapsed>
+        <Modifier>None</Modifier>
+      </Entity>
+    </Entities>
+    <Relationships>
+      <Relationship type="Realization" first="2" second="0">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Realization" first="3" second="0">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Realization" first="5" second="1">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Realization" first="4" second="1">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Realization" first="7" second="6">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+      </Relationship>
+      <Relationship type="Realization" first="8" second="6">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>370</X>
+          <Y>326</Y>
+        </BendPoint>
+      </Relationship>
+      <Relationship type="Dependency" first="7" second="2">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>104</X>
+          <Y>605</Y>
+        </BendPoint>
+        <BendPoint relativeToStartShape="False">
+          <X>591</X>
+          <Y>605</Y>
+        </BendPoint>
+      </Relationship>
+      <Relationship type="Dependency" first="7" second="5">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>127</X>
+          <Y>635</Y>
+        </BendPoint>
+        <BendPoint relativeToStartShape="False">
+          <X>1006</X>
+          <Y>597</Y>
+        </BendPoint>
+      </Relationship>
+      <Relationship type="Dependency" first="8" second="3">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>345</X>
+          <Y>657</Y>
+        </BendPoint>
+        <BendPoint relativeToStartShape="False">
+          <X>801</X>
+          <Y>616</Y>
+        </BendPoint>
+      </Relationship>
+      <Relationship type="Dependency" first="8" second="4">
+        <StartOrientation>Vertical</StartOrientation>
+        <EndOrientation>Vertical</EndOrientation>
+        <BendPoint relativeToStartShape="True">
+          <X>365</X>
+          <Y>674</Y>
+        </BendPoint>
+        <BendPoint relativeToStartShape="False">
+          <X>1219</X>
+          <Y>598</Y>
+        </BendPoint>
+      </Relationship>
+    </Relationships>
+  </ProjectItem>
+</Project>

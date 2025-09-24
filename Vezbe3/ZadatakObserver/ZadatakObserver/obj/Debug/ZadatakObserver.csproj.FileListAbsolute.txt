@@ -1,0 +1,7 @@
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakObserver\ZadatakObserver\bin\Debug\ZadatakObserver.exe.config
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakObserver\ZadatakObserver\bin\Debug\ZadatakObserver.exe
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakObserver\ZadatakObserver\bin\Debug\ZadatakObserver.pdb
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakObserver\ZadatakObserver\obj\Debug\ZadatakObserver.csproj.AssemblyReference.cache
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakObserver\ZadatakObserver\obj\Debug\ZadatakObserver.csproj.CoreCompileInputs.cache
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakObserver\ZadatakObserver\obj\Debug\ZadatakObserver.exe
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe3\ZadatakObserver\ZadatakObserver\obj\Debug\ZadatakObserver.pdb

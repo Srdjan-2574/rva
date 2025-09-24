@@ -1,0 +1,7 @@
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe4\ZadatakStrategy\ZadatakStrategy\bin\Debug\ZadatakStrategy.exe.config
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe4\ZadatakStrategy\ZadatakStrategy\bin\Debug\ZadatakStrategy.exe
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe4\ZadatakStrategy\ZadatakStrategy\bin\Debug\ZadatakStrategy.pdb
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe4\ZadatakStrategy\ZadatakStrategy\obj\Debug\ZadatakStrategy.csproj.AssemblyReference.cache
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe4\ZadatakStrategy\ZadatakStrategy\obj\Debug\ZadatakStrategy.csproj.CoreCompileInputs.cache
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe4\ZadatakStrategy\ZadatakStrategy\obj\Debug\ZadatakStrategy.exe
+C:\Users\Srky\Desktop\FTN\LetnjiSemestar\RVA\Vezbe4\ZadatakStrategy\ZadatakStrategy\obj\Debug\ZadatakStrategy.pdb

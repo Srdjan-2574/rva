@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\iosnovneinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\iosnovneinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\radnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\radnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\ivrata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\ivrata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\igenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\igenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\ikljuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\ikljuc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\zaposleni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\zaposleni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\stipendista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\stipendista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\radnikmenadzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\radnikmenadzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\generatortxt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\generatortxt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|c:\\users\\srky\\desktop\\ftn\\letnjisemestar\\rva\\vezbe5\\solid\\solid\\solid.principi\\generatorxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C80DC9AD-89C3-444B-AD56-6BD63F500001}|SOLID\\SOLID.csproj|solutionrelative:solid\\solid.principi\\generatorxml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IKljuc.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\IKljuc.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\IKljuc.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\IKljuc.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\IKljuc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T16:07:54.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IVrata.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\IVrata.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\IVrata.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\IVrata.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\IVrata.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\Program.cs",
+              "RelativeDocumentMoniker": "SOLID\\Program.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\Program.cs",
+              "RelativeToolTip": "SOLID\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RadnikMenadzer.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\RadnikMenadzer.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\RadnikMenadzer.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\RadnikMenadzer.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\RadnikMenadzer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Radnik.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\Radnik.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\Radnik.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\Radnik.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\Radnik.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\IGenerator.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\IGenerator.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\IGenerator.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\IGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GeneratorXml.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\GeneratorXml.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\GeneratorXml.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\GeneratorXml.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\GeneratorXml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GeneratorTxt.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\GeneratorTxt.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\GeneratorTxt.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\GeneratorTxt.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\GeneratorTxt.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowBoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Stipendista.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\Stipendista.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\Stipendista.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\Stipendista.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\Stipendista.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IOsnovneInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\IOsnovneInfo.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\IOsnovneInfo.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\IOsnovneInfo.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\IOsnovneInfo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Zaposleni.cs",
+              "DocumentMoniker": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\Zaposleni.cs",
+              "RelativeDocumentMoniker": "SOLID\\solid.principi\\Zaposleni.cs",
+              "ToolTip": "C:\\Users\\Srky\\Desktop\\FTN\\LetnjiSemestar\\RVA\\Vezbe5\\SOLID\\SOLID\\solid.principi\\Zaposleni.cs",
+              "RelativeToolTip": "SOLID\\solid.principi\\Zaposleni.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:55:31.159Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

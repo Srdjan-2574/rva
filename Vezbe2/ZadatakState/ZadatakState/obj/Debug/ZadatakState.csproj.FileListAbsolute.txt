@@ -1,0 +1,7 @@
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 3\ZadatakState\ZadatakState\bin\Debug\ZadatakState.exe.config
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 3\ZadatakState\ZadatakState\bin\Debug\ZadatakState.exe
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 3\ZadatakState\ZadatakState\bin\Debug\ZadatakState.pdb
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 3\ZadatakState\ZadatakState\obj\Debug\ZadatakState.csproj.AssemblyReference.cache
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 3\ZadatakState\ZadatakState\obj\Debug\ZadatakState.csproj.CoreCompileInputs.cache
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 3\ZadatakState\ZadatakState\obj\Debug\ZadatakState.exe
+D:\!FTN\!RVA Vezbe\DesignPattern zadaci\Vezbe 3\ZadatakState\ZadatakState\obj\Debug\ZadatakState.pdb
